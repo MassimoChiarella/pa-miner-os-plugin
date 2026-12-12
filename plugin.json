@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "pa-miner-os",
+  "version": "1.0.0",
+  "description": "Review mining hardware, compare Bittensor setups and retrieve verified setup steps. Operator approvals remain in Miner OS.",
+  "homepage": "https://www.parallelassembly.ai/miner-os?mode=agent"
+}
